@@ -1,0 +1,51 @@
+employee_code,full_name,employment_type,branch,target_weekly_hours,max_weekly_hours,hourly_rate_rm
+SW-0001,Muhammad Hakim bin Rosli,Full-time,KLCC Pavilion Outlet,40.0,45.0,16.5
+SW-0002,Siti Nurhaliza binti Aziz,Full-time,KLCC Pavilion Outlet,40.0,45.0,16.5
+SW-0003,Wong Jia Hao,Full-time,KLCC Pavilion Outlet,40.0,45.0,14.5
+SW-0004,Ramesh a/l Subramaniam,Full-time,KLCC Pavilion Outlet,40.0,45.0,14.5
+SW-0005,Nurul Izzati binti Hamid,Full-time,KLCC Pavilion Outlet,40.0,45.0,14.0
+SW-0006,Ahmad Faizal bin Yusof,Full-time,KLCC Pavilion Outlet,40.0,45.0,11.5
+SW-0007,Chong Wei Keong,Full-time,KLCC Pavilion Outlet,40.0,45.0,11.5
+SW-0008,Aisyah Sofea binti Mazlan,Full-time,KLCC Pavilion Outlet,40.0,45.0,11.0
+SW-0009,Jason Lim Boon Kiat,Full-time,KLCC Pavilion Outlet,40.0,45.0,11.0
+SW-0010,Priya Darshini a/p Kumar,Full-time,KLCC Pavilion Outlet,40.0,45.0,11.5
+SW-0011,Hafizuddin bin Zulkifli,Part-time,KLCC Pavilion Outlet,20.0,30.0,10.0
+SW-0012,Emily Tan Xin Yi,Part-time,KLCC Pavilion Outlet,20.0,30.0,10.0
+SW-0013,Nadia Farhana binti Idris,Part-time,KLCC Pavilion Outlet,20.0,30.0,10.0
+SW-0014,Kevin Ng Chun Kit,Part-time,KLCC Pavilion Outlet,20.0,30.0,10.5
+SW-0015,Shalini a/p Murugan,Part-time,KLCC Pavilion Outlet,18.0,28.0,10.0
+SW-0016,Zainal Abidin bin Kassim,Part-time,KLCC Pavilion Outlet,20.0,30.0,10.0
+SW-0017,Chloe Yap Siew Mei,Part-time,KLCC Pavilion Outlet,20.0,28.0,10.5
+SW-0018,Irfan Syahmi bin Othman,Part-time,KLCC Pavilion Outlet,20.0,30.0,10.0
+SW-0019,Darren Goh Ming Xuan,Temporary,KLCC Pavilion Outlet,16.0,32.0,9.5
+SW-0020,Syahirah binti Mokhtar,Temporary,KLCC Pavilion Outlet,16.0,32.0,9.5
+SW-0021,Mohd Amirul bin Hassan,Full-time,Petaling Jaya SS2 Outlet,40.0,45.0,16.0
+SW-0022,Rachel Lee Pei Shan,Full-time,Petaling Jaya SS2 Outlet,40.0,45.0,16.0
+SW-0023,Suresh a/l Krishnan,Full-time,Petaling Jaya SS2 Outlet,40.0,45.0,14.0
+SW-0024,Azman Shah bin Rahman,Full-time,Petaling Jaya SS2 Outlet,40.0,45.0,14.0
+SW-0025,Tan Kah Seng,Full-time,Petaling Jaya SS2 Outlet,40.0,45.0,11.5
+SW-0026,Farah Wahida binti Zain,Full-time,Petaling Jaya SS2 Outlet,40.0,45.0,11.0
+SW-0027,Bryan Ooi Zi Yang,Full-time,Petaling Jaya SS2 Outlet,40.0,45.0,11.5
+SW-0028,Deepa a/p Selvam,Part-time,Petaling Jaya SS2 Outlet,20.0,30.0,10.0
+SW-0029,Nabilah Huda binti Salleh,Part-time,Petaling Jaya SS2 Outlet,20.0,30.0,10.0
+SW-0030,Marcus Lau Sheng Jie,Part-time,Petaling Jaya SS2 Outlet,20.0,30.0,10.0
+SW-0031,Hannah Chew Mei Qi,Part-time,Petaling Jaya SS2 Outlet,20.0,28.0,10.5
+SW-0032,Imran Hakim bin Razali,Part-time,Petaling Jaya SS2 Outlet,20.0,30.0,10.5
+SW-0033,Vivian Koh Hui Ying,Part-time,Petaling Jaya SS2 Outlet,18.0,28.0,10.0
+SW-0034,Firdaus bin Ismail,Temporary,Petaling Jaya SS2 Outlet,16.0,32.0,9.5
+SW-0035,Amanda Ong Jia Min,Temporary,Petaling Jaya SS2 Outlet,16.0,32.0,9.5
+SW-0036,Harith Iskandar bin Nordin,Temporary,Petaling Jaya SS2 Outlet,16.0,30.0,9.5
+SW-0037,Derrick Yong Chee Keong,Full-time,Bangsar Village Outlet,40.0,45.0,16.5
+SW-0038,Zulaikha binti Mansor,Full-time,Bangsar Village Outlet,40.0,45.0,14.5
+SW-0039,Vignesh a/l Baskaran,Full-time,Bangsar Village Outlet,40.0,45.0,14.5
+SW-0040,Nur Hidayah Binti Bakar,Full-time,Bangsar Village Outlet,40.0,45.0,11.5
+SW-0041,Gabriel Teoh Wei Liang,Full-time,Bangsar Village Outlet,40.0,45.0,12.0
+SW-0042,Khairul Anuar bin Samad,Part-time,Bangsar Village Outlet,20.0,30.0,10.5
+SW-0043,Melissa Kwan Pei Ying,Part-time,Bangsar Village Outlet,20.0,30.0,10.5
+SW-0044,Syafiq Aiman bin Latif,Part-time,Bangsar Village Outlet,20.0,30.0,10.0
+SW-0045,Joanne Sim Yi Ling,Part-time,Bangsar Village Outlet,20.0,30.0,10.5
+SW-0046,Danial Hakim bin Kamarul,Part-time,Bangsar Village Outlet,20.0,30.0,11.0
+SW-0047,Kavitha a/p Ganesan,Part-time,Bangsar Village Outlet,20.0,30.0,10.0
+SW-0048,Eugene Foo Wai Kit,Temporary,Bangsar Village Outlet,16.0,32.0,9.5
+SW-0049,Intan Baizura binti Ali,Temporary,Bangsar Village Outlet,16.0,32.0,9.5
+SW-0050,Aliff Haikal bin Zamri,Temporary,Bangsar Village Outlet,16.0,32.0,9.5

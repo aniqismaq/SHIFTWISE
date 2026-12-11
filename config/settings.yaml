@@ -1,0 +1,31 @@
+business:
+  name: "Rasa Nusantara Kitchen"
+  currency: "RM"
+  timezone: "Asia/Kuala_Lumpur"
+
+scheduling:
+  min_rest_hours: 11.0
+  max_consecutive_days: 6
+  allow_cross_branch_default: false
+  solver_time_limit_seconds: 10
+
+employment_defaults:
+  Full-time:
+    target_weekly_hours: 40.0
+    max_weekly_hours: 45.0
+  Part-time:
+    target_weekly_hours: 20.0
+    max_weekly_hours: 30.0
+  Temporary:
+    target_weekly_hours: 16.0
+    max_weekly_hours: 36.0
+
+overtime:
+  daily_normal_hours: 8.0
+  weekly_ot_threshold_ft: 45.0
+  weekly_ot_threshold_pt: 30.0
+  weekly_ot_threshold_temp: 36.0
+  ot_rate_normal: 1.5
+  ot_rate_rest_day: 2.0
+  ot_rate_public_holiday: 3.0
+  hour_limit_warning_pct: 90.0

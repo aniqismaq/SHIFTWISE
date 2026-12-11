@@ -1,0 +1,8 @@
+streamlit>=1.38.0
+ortools>=9.11
+pandas>=2.2.0
+openpyxl>=3.1.0
+plotly>=5.20.0
+PyYAML>=6.0
+fpdf2>=2.7.9
+pytest>=8.0

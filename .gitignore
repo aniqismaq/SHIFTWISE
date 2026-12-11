@@ -1,0 +1,15 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime user uploads & transient imports
+data/uploads/
+data/imports/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
